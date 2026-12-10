@@ -145,7 +145,7 @@ def screens_note():
     return (
         '<div class="fineprint" id="screens-note">'
         '<p><b>About these screenshots.</b> They show the MaPC app with a sample library, and are examples of games we&rsquo;ve run '
-        'on our own Mac with MaPC. They are for illustration only. Play times, dates, save backups and install status are sample data, '
+        'on our own Mac with MaPC. Those games were tested on a MacBook Pro with the Apple M4 Max chip; other Macs may perform differently. They are for illustration only. Play times, dates, save backups and install status are sample data, '
         'and some titles are demo versions, labelled &ldquo;Demo&rdquo;.</p>'
         '<p>All game titles, cover art, logos, characters, screenshots, descriptions and trademarks belong to their respective '
         'developers, publishers and other rights holders. All rights are reserved by them. They appear here only to identify the games '
