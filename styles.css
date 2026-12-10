@@ -254,9 +254,15 @@ footer::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 8px
 
 /* Real screenshots */
 .stage.shots { padding: 0; background: none; border: 0; border-radius: 0; overflow: visible; }
-.stage.shots img, .shot img { width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--line); box-shadow: 0 30px 60px -30px rgba(31, 15, 26, .5); }
+.stage.shots img, .shot img { width: 100%; height: auto; border-radius: 2% / 3.2%; border: 1px solid var(--line); box-shadow: 0 30px 60px -30px rgba(31, 15, 26, .5); }
 .tour { display: grid; grid-template-columns: repeat(2, 1fr); gap: 40px 28px; margin-top: 52px; }
 @media (max-width: 760px) { .tour { grid-template-columns: 1fr; } }
 .shot { margin: 0; }
 .shot figcaption { margin-top: 14px; font-size: 15.5px; color: var(--fade); max-width: 32em; }
 .shot figcaption b { color: var(--ink); font-weight: 600; }
+.fineprint { margin-top: 44px; padding-top: 20px; border-top: 1px solid var(--line); font-size: 12px; line-height: 1.6; color: var(--fade); }
+.fineprint p, .fineprint ul { margin: 0 0 10px; }
+.fineprint ul { padding-left: 18px; columns: 2; column-gap: 28px; }
+.fineprint b { color: var(--ink); font-weight: 600; }
+.fineprint a, .caption a { color: inherit; text-decoration: underline; }
+@media (max-width: 760px) { .fineprint ul { columns: 1; } }

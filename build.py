@@ -78,7 +78,7 @@ NAV = [("features", "Features", "index.html#features", True), ("support", "Suppo
 
 
 SHOTS = ROOT / "assets" / "screens"
-TOUR = [("library", "Your whole library, one place.", "Steam, Epic, GOG and Amazon side by side, with search and sorting."),
+TOUR = [("library", "Your whole library, one place.", "Games from your different stores side by side, with search and sorting."),
         ("game", "Game pages with their own colors.", "Each game gets a page tinted by its art, with play time, details and settings."),
         ("stats", "Playtime stats.", "Hours per week and store, and your most played. A supporter extra."),
         ("saves", "Settings and save backup.", "Graphics, Retina and more for each game, and one-click save backup to iCloud Drive or any folder. Supporter extras.")]
@@ -122,7 +122,42 @@ def hero_visual():
     if not f:
         return MOCK  # an illustration until real screenshots exist
     return ('<div class="stage shots">' + img(f, "The MaPC home screen: a featured game, and the installed games ready to play", True)
-            + '</div>')
+            + '</div>' + SHOT_CAPTION)
+
+
+SHOT_CAPTION = ('<p class="caption">Real MaPC screens showing a sample library, for illustration only. '
+                'Game names and artwork belong to their owners. <a href="#screens-note">Read the fine print</a>.</p>')
+
+# Who owns each game shown in assets/screens. Update this list whenever the screenshots change.
+SHOWN_GAMES = [
+    ("Automobilista 2", "Reiza Studios"),
+    ("End of Abyss", "developed by Section 9 Interactive, published by Epic Games Publishing"),
+    ("Kena: Bridge of Spirits", "Ember Lab"),
+    ("Mafia: Definitive Edition", "developed by Hangar 13, published by 2K"),
+    ("Red Dead Redemption 2", "Rockstar Games"),
+    ("REPLACED", "developed by Sad Cat Studios, published by Thunderful Publishing"),
+    ("Winds of Viridia", "Shark Jump"),
+]
+
+
+def screens_note():
+    owners = "".join(f"<li><b>{html.escape(game)}</b>: {html.escape(owner)}</li>" for game, owner in SHOWN_GAMES)
+    return (
+        '<div class="fineprint" id="screens-note">'
+        '<p><b>About these screenshots.</b> They show the MaPC app with a sample library, and are examples of games we&rsquo;ve run '
+        'on our own Mac with MaPC. They are for illustration only. Play times, dates, save backups and install status are sample data, '
+        'and some titles are demo versions, labelled &ldquo;Demo&rdquo;.</p>'
+        '<p>All game titles, cover art, logos, characters, screenshots, descriptions and trademarks belong to their respective '
+        'developers, publishers and other rights holders. All rights are reserved by them. They appear here only to identify the games '
+        'and to show how MaPC displays them.</p>'
+        f'<ul>{owners}</ul>'
+        '<p>MaPC and Steale LLC are not affiliated with, sponsored by, licensed by or endorsed by any of these companies, or by any '
+        'store shown. No game is included with MaPC or sold by us: you need your own copy from its store.</p>'
+        '<p>Showing a game here is not a promise that it will run, or run well, on your Mac. That depends on your Mac, your version of '
+        'macOS, the game and its updates, and any anti-cheat or launcher it uses.</p>'
+        f'<p>If you hold rights to something shown here and want it removed, email <a href="mailto:{EMAIL}">{EMAIL}</a> '
+        'and we&rsquo;ll take it down.</p>'
+        '</div>')
 
 
 def tour():
@@ -134,7 +169,7 @@ def tour():
     if not figs:
         return ""
     return ('<section id="tour"><p class="eyebrow">A look inside</p><h2>Made for the Mac. <span class="fade">Not a web page in a window.</span></h2>'
-            '<div class="tour">' + "".join(figs) + "</div></section>")
+            '<div class="tour">' + "".join(figs) + "</div>" + screens_note() + "</section>")
 
 
 def icon(name):
@@ -194,7 +229,7 @@ def layout(meta, body, filename):
 </div>
 <div class="legal">
 <p>&copy; <span data-year>2026</span> Steale LLC. All rights reserved.</p>
-<p>MaPC isn&rsquo;t affiliated with or endorsed by Valve, Epic Games, GOG, Amazon, Apple, CodeWeavers, Microsoft or NVIDIA. Steam, Epic Games, GOG, Amazon Games, Apple, Mac, macOS, Metal, CrossOver, Microsoft, Windows, DirectX, Direct3D, NVIDIA and DLSS are trademarks of their owners and are used only to identify what MaPC works with or is built from.</p>
+<p>MaPC isn&rsquo;t affiliated with or endorsed by Valve, Epic Games, GOG, Amazon, Apple, CodeWeavers, Microsoft or NVIDIA. Steam, Epic Games, GOG, Amazon Games, Apple, Mac, macOS, Metal, CrossOver, Microsoft, Windows, DirectX, Direct3D, NVIDIA and DLSS are trademarks of their owners and are used only to identify what MaPC works with or is built from. Game names and artwork belong to their developers and publishers, who aren&rsquo;t affiliated with and don&rsquo;t endorse MaPC.</p>
 </div>
 </div></footer>
 <script src="site.js" defer></script>
