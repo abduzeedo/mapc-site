@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-13",
   "supporters": [
     {
       "name": "k",
@@ -1091,6 +1091,22 @@
     },
     {
       "name": "D. S.",
+      "tier": "arcade-hero"
+    },
+    {
+      "name": "C. C. Y.",
+      "tier": "insert-coin"
+    },
+    {
+      "name": "保.",
+      "tier": "high-scorer"
+    },
+    {
+      "name": "H. C. C.",
+      "tier": "high-scorer"
+    },
+    {
+      "name": "J. Y.",
       "tier": "arcade-hero"
     }
   ]
