@@ -20,6 +20,17 @@
         "d3dMetal",
         "dxmt"
       ]
+    },
+    {
+      "version": "2.0.3",
+      "url": "https://github.com/abduzeedo/mapc-site/releases/download/engine-2.0.3/mapc-engine-2.0.3.tar.xz",
+      "sha256": "80158c68f56be7de6e49fb15c1473075b9fb6c09b6eaada5de1fc650f3dd8299",
+      "size": 299987856,
+      "minAppVersion": "1.0.1",
+      "backends": [
+        "d3dMetal",
+        "dxmt"
+      ]
     }
   ],
   "steamArgs": [
