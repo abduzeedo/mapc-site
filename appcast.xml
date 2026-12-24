@@ -3,13 +3,13 @@
     <channel>
         <title>MaPC</title>
         <item>
-            <title>1.1.48</title>
-            <pubDate>Thu, 24 Dec 2026 11:57:12 -0800</pubDate>
+            <title>1.1.49</title>
+            <pubDate>Thu, 24 Dec 2026 14:49:46 -0800</pubDate>
             <link>https://mapc.games</link>
-            <sparkle:version>1.1.48</sparkle:version>
-            <sparkle:shortVersionString>1.1.48</sparkle:shortVersionString>
+            <sparkle:version>1.1.49</sparkle:version>
+            <sparkle:shortVersionString>1.1.49</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/abduzeedo/mapc-site/releases/download/v1.1.48/MaPC.dmg" length="9832818" type="application/octet-stream" sparkle:edSignature="8RFxvmwrqEHrsXZT89L005Vy6A8Qa/RY6ghVBWvgrpK+aBn6oE5fjRDblQMTHBgW7voPCOY5s0wYWlid/fReAw=="/>
+            <enclosure url="https://github.com/abduzeedo/mapc-site/releases/download/v1.1.49/MaPC.dmg" length="9842115" type="application/octet-stream" sparkle:edSignature="iHzCKTUI8CVAZBYPkpWb5LjTKVSbrv5q6Miah2MzFe9RN6/iBkA6S5kS4MUhzRK/5qs8ROWnarSpIA9YDh/kCw=="/>
         </item>
     </channel>
 </rss>
