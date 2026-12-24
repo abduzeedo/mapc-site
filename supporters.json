@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-24",
   "supporters": [
     {
       "name": "k",
@@ -1108,6 +1108,58 @@
     {
       "name": "J. Y.",
       "tier": "arcade-hero"
+    },
+    {
+      "name": "J. P.",
+      "tier": "insert-coin"
+    },
+    {
+      "name": "D.",
+      "tier": "insert-coin"
+    },
+    {
+      "name": "V. N.",
+      "tier": "insert-coin"
+    },
+    {
+      "name": "季.",
+      "tier": "insert-coin"
+    },
+    {
+      "name": "N. F.",
+      "tier": "insert-coin"
+    },
+    {
+      "name": "S",
+      "tier": "insert-coin"
+    },
+    {
+      "name": "I. I.",
+      "tier": "insert-coin"
+    },
+    {
+      "name": "A. V.",
+      "tier": "insert-coin"
+    },
+    {
+      "name": "E. K.",
+      "tier": "insert-coin"
+    },
+    {
+      "name": "R. Z.",
+      "tier": "insert-coin"
+    },
+    {
+      "name": "J. N.",
+      "tier": "insert-coin"
+    },
+    {
+      "name": "E. R.",
+      "tier": "insert-coin"
+    },
+    {
+      "name": "S. A.",
+      "tier": "insert-coin"
     }
   ]
 }
